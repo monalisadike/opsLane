@@ -1,0 +1,4 @@
+project_id = "opslane"
+
+[functions.ai-analysis]
+verify_jwt = true
